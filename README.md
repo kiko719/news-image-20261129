@@ -1,4 +1,4 @@
-# news-image-20261129 — The World in One Day
+# news-image-20261129 — The World in One Day (v2)
 
 [![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/competitions/news-image-20261129)
 [![Python 3.13](https://img.shields.io/badge/python-3.13-blue)](https://www.python.org/)
@@ -23,6 +23,19 @@ in code):
 - Timeline strip (UTC), world map with 13 numbered pins, DATE CHECK
   strip listing the 27/28-November traps that were excluded, HOW SURE
   legend (CONFIRMED / OFFICIAL / REPORTED / CLAIM)
+
+## v2 polish (over v1, 94/100)
+
+- Hero illustrations redrawn to read instantly: ballot box + parliament
+  seat bars (PP 134 / PSOE 116 / Vox 52) on card 1; tanker with
+  explosion burst + mine on card 2; enlarged drone silhouette +
+  intercept burst on card 3.
+- Pin 13 (GLOBAL) moved out of the Europe cluster with a leader line;
+  all 13 map pins keep ≥28 px spacing (verified on the render).
+- Key numbers re-verified from multiple independent sources before
+  building: Spain final PP 134 / PSOE 116 / Vox 52 (99.99% counted,
+  Ministry of the Interior via Wikipedia); Brent $90.84 (29 Nov
+  front-month quote, multiple market briefings).
 
 ## Build
 
