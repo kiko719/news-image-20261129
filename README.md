@@ -1,4 +1,4 @@
-# news-image-20261129 — The World in One Day (v2)
+# news-image-20261129 — The World in One Day (v3)
 
 [![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 [![rank](https://make.fun/badge/news-image-20261129/kiko719/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
@@ -25,6 +25,23 @@ in code):
 - Timeline strip (UTC), world map with 13 numbered pins, DATE CHECK
   strip listing the 27/28-November traps that were excluded, HOW SURE
   legend (CONFIRMED / OFFICIAL / REPORTED / CLAIM)
+
+## v3 fix (over v2, 97/100 — same image, byte-identical)
+
+v2 was submitted 1 Dec 2026 and rejected in the dev run
+(`run_completes`, exit code 1); every other check passed
+(`thinking_in_window`, `thinking_reproduces` 98.4% authored,
+`repo_readme`, `repo_about`, `security_audit`). Cause, proven from
+the kit's RULES.txt and the harness source: the grader runs the
+program with cwd=`/bot` (the repo, materialized read-only) and a
+writable `/output` advertised as `MAKEFUN_OUTPUT_DIR=/output` — but
+v2 saved `entry.png` next to `__file__`, i.e. into the read-only
+repo, so `img.save` raised `PermissionError` and the program died.
+v3 writes to `MAKEFUN_OUTPUT_DIR` (or `/output` when it exists),
+falling back to the program's own directory only for local runs;
+fonts fall back to Pillow's default font instead of dying if the
+container lacks DejaVu. The drawing is unchanged, so `entry.png` is
+byte-identical to v2's (SHA256 in `SELF-SCORE.md`).
 
 ## v2 polish (over v1, 94/100)
 
