@@ -1,0 +1,45 @@
+# news-image-20261129 — The World in One Day
+
+[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/competitions/news-image-20261129)
+[![Python 3.13](https://img.shields.io/badge/python-3.13-blue)](https://www.python.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+Entry for the make.fun bounty
+[news-image-20261129](https://make.fun/competitions/news-image-20261129)
+— "Sum up 29 November's world news in one image".
+
+## What it is
+
+A deterministic 1024×1024 frontpage built with Pillow from
+`main.py` (no network, no photos — every scene and the map are drawn
+in code):
+
+- **39 dated stories, 10 regions** — all from Sunday 29 November 2026 (UTC)
+- **13 illustrated cards** (Spain election, 3rd Hormuz tanker, Ukraine
+  drone war, Pakistan troops to Saudi, Taiwan local wins, Netanyahu–
+  Eisenkot talks fail, Gaza truce frays, Crete migrant rescue, El Niño
+  floods, Sudan drone strikes, Uganda mRNA Ebola trial, US storms,
+  markets rally) + **26 one-line briefs**
+- Timeline strip (UTC), world map with 13 numbered pins, DATE CHECK
+  strip listing the 27/28-November traps that were excluded, HOW SURE
+  legend (CONFIRMED / OFFICIAL / REPORTED / CLAIM)
+
+## Build
+
+```sh
+python3 main.py   # writes entry.png (1024x1024), exit 0
+```
+
+Deterministic: repeated runs produce identical bytes
+(SHA256 in `SELF-SCORE.md`).
+
+## Sources
+
+Reuters, AP, BBC, Al Jazeera, NPR, CNN, DW, France 24, SCMP, NHK,
+ABC, Politico, Foreign Policy, The Guardian, Channel News Asia, Sky,
+go.com, ICC, WHO, UKMTO, market data. Full research notes:
+`../bounty-news/news29-research.md` (in the builder's workspace).
+
+## License
+
+MIT — see `LICENSE`.
